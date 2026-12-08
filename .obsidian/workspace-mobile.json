@@ -11,17 +11,10 @@
             "id": "a5a66d369ddedeeb",
             "type": "leaf",
             "state": {
-              "type": "canvas",
-              "state": {
-                "file": "Tanpa judul.canvas",
-                "viewState": {
-                  "x": 0,
-                  "y": 193,
-                  "zoom": 0
-                }
-              },
-              "icon": "lucide-layout-dashboard",
-              "title": "Tanpa judul"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Tampilan grafik"
             }
           }
         ]
@@ -175,10 +168,11 @@
   },
   "active": "a5a66d369ddedeeb",
   "lastOpenFiles": [
+    "99 - Templates/Template Proyek Fills Code.md",
     "README - Home.md",
+    "Tanpa judul.canvas",
     "99 - Templates/Template Daily Note.md",
     "99 - Templates/Template Catatan Kuliah.md",
-    "99 - Templates/Template Proyek Fills Code.md",
     "99 - Templates",
     "90 - Daily",
     "03 - Pribadi/Pribadi Hub.md",
@@ -187,7 +181,6 @@
     "02 - Kuliah",
     "01 - Fills Code/Fills Code Hub.md",
     "01 - Fills Code",
-    "00 - Inbox",
-    "Tanpa judul.canvas"
+    "00 - Inbox"
   ]
 }
