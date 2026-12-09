@@ -16,8 +16,23 @@
               "icon": "lucide-git-fork",
               "title": "Tampilan grafik"
             }
+          },
+          {
+            "id": "b01718c0f937ddf0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 - Fills Code/Fills Code Hub.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Fills Code Hub"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -166,18 +181,18 @@
       "bases:Buat basis baru": false
     }
   },
-  "active": "a5a66d369ddedeeb",
+  "active": "b01718c0f937ddf0",
   "lastOpenFiles": [
-    "99 - Templates/Template Proyek Fills Code.md",
     "README - Home.md",
+    "02 - Kuliah/Kuliah Hub.md",
+    "99 - Templates/Template Catatan Kuliah.md",
+    "03 - Pribadi/Pribadi Hub.md",
+    "99 - Templates/Template Proyek Fills Code.md",
     "Tanpa judul.canvas",
     "99 - Templates/Template Daily Note.md",
-    "99 - Templates/Template Catatan Kuliah.md",
     "99 - Templates",
     "90 - Daily",
-    "03 - Pribadi/Pribadi Hub.md",
     "03 - Pribadi",
-    "02 - Kuliah/Kuliah Hub.md",
     "02 - Kuliah",
     "01 - Fills Code/Fills Code Hub.md",
     "01 - Fills Code",
