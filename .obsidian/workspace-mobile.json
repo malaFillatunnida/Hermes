@@ -23,12 +23,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 - Fills Code/Fills Code Hub.md",
+                "file": "99 - Templates/Template Proyek Fills Code.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Fills Code Hub"
+              "title": "Template Proyek Fills Code"
             }
           }
         ],
@@ -128,6 +128,7 @@
         "state": {
           "type": "backlink",
           "state": {
+            "file": "99 - Templates/Template Proyek Fills Code.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -183,18 +184,18 @@
   },
   "active": "b01718c0f937ddf0",
   "lastOpenFiles": [
+    "99 - Templates/Template Daily Note.md",
+    "01 - Fills Code/Fills Code Hub.md",
     "README - Home.md",
     "02 - Kuliah/Kuliah Hub.md",
     "99 - Templates/Template Catatan Kuliah.md",
     "03 - Pribadi/Pribadi Hub.md",
     "99 - Templates/Template Proyek Fills Code.md",
     "Tanpa judul.canvas",
-    "99 - Templates/Template Daily Note.md",
     "99 - Templates",
     "90 - Daily",
     "03 - Pribadi",
     "02 - Kuliah",
-    "01 - Fills Code/Fills Code Hub.md",
     "01 - Fills Code",
     "00 - Inbox"
   ]
