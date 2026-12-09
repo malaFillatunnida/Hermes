@@ -31,8 +31,7 @@
               "title": "Template Proyek Fills Code"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -128,7 +127,6 @@
         "state": {
           "type": "backlink",
           "state": {
-            "file": "99 - Templates/Template Proyek Fills Code.md",
             "collapseAll": false,
             "extraContext": false,
             "sortOrder": "alphabetical",
@@ -182,15 +180,15 @@
       "bases:Buat basis baru": false
     }
   },
-  "active": "b01718c0f937ddf0",
+  "active": "a5a66d369ddedeeb",
   "lastOpenFiles": [
+    "99 - Templates/Template Proyek Fills Code.md",
     "99 - Templates/Template Daily Note.md",
     "01 - Fills Code/Fills Code Hub.md",
     "README - Home.md",
     "02 - Kuliah/Kuliah Hub.md",
     "99 - Templates/Template Catatan Kuliah.md",
     "03 - Pribadi/Pribadi Hub.md",
-    "99 - Templates/Template Proyek Fills Code.md",
     "Tanpa judul.canvas",
     "99 - Templates",
     "90 - Daily",
