@@ -23,15 +23,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "99 - Templates/Template Proyek Fills Code.md",
+                "file": "02 - Kuliah/Kuliah Hub.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Template Proyek Fills Code"
+              "title": "Kuliah Hub"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -180,7 +181,7 @@
       "bases:Buat basis baru": false
     }
   },
-  "active": "a5a66d369ddedeeb",
+  "active": "b01718c0f937ddf0",
   "lastOpenFiles": [
     "99 - Templates/Template Proyek Fills Code.md",
     "99 - Templates/Template Daily Note.md",
