@@ -23,15 +23,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01 - Fills Code/Fills Code Hub.md",
+                "file": "99 - Templates/Template Catatan Kuliah.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Fills Code Hub"
+              "title": "Template Catatan Kuliah"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -180,15 +181,15 @@
       "bases:Buat basis baru": false
     }
   },
-  "active": "a5a66d369ddedeeb",
+  "active": "b01718c0f937ddf0",
   "lastOpenFiles": [
-    "01 - Fills Code/Fills Code Hub.md",
+    "03 - Pribadi/Pribadi Hub.md",
     "02 - Kuliah/Kuliah Hub.md",
+    "01 - Fills Code/Fills Code Hub.md",
     "99 - Templates/Template Proyek Fills Code.md",
     "99 - Templates/Template Daily Note.md",
     "README - Home.md",
     "99 - Templates/Template Catatan Kuliah.md",
-    "03 - Pribadi/Pribadi Hub.md",
     "Tanpa judul.canvas",
     "99 - Templates",
     "90 - Daily",
